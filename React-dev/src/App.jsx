@@ -1,6 +1,7 @@
 import AmazonProductTab from "./AmazonProductTab";
 import ClickEvent from "./ClickEvent";
 import NonClickEvent from "./NonClickEvent";
+import From from "./From";
 // import Card from './TitleTab'
 
 // import './App.css'
@@ -18,10 +19,12 @@ import NonClickEvent from "./NonClickEvent";
 
 function App(){
   return(<>
-    <AmazonProductTab/>
+
+  <From/>
+    {/* <AmazonProductTab/>
 
     <ClickEvent/>
-    <NonClickEvent/>
+    <NonClickEvent/> */}
     </>
   );
 }
