@@ -1,17 +1,19 @@
 import { useState } from 'react';
-
+import LikeButton from './LikeButton';
 import './App.css';
 
 function App() {
-let [count,setcount]=useState(0);
+// let [count,setcount]=useState(0);
 
-let incount=()=>{
-  setcount(count+1);
-}
+// let incount=()=>{
+//   setcount(count+1);
+// }
 return(
   <>
-  <h1>{count}</h1>
-    <button onClick={incount}>Count</button>
+  {/* <h1>{count}</h1>
+    <button onClick={incount}>Count</button> */}
+
+    <LikeButton/>
   </>
 );
   
