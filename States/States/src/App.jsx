@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import LikeButton from './LikeButton';
+import ButtonsUpdateSeprate from './ButtonsUpdateSeprate';
 import './App.css';
 
 function App() {
@@ -13,7 +14,11 @@ return(
   {/* <h1>{count}</h1>
     <button onClick={incount}>Count</button> */}
 
-    <LikeButton/>
+    {/* <LikeButton/> */}
+
+
+    <ButtonsUpdateSeprate/>
+    <ButtonsUpdateSeprate/>
   </>
 );
   
