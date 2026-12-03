@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import LikeButton from './LikeButton';
 import ButtonsUpdateSeprate from './ButtonsUpdateSeprate';
+import ButtonsUpdateTogether from './ButtonsUpdateTogether'
 import './App.css';
 
 function App() {
@@ -19,6 +20,9 @@ return(
 
     <ButtonsUpdateSeprate/>
     <ButtonsUpdateSeprate/>
+
+<h1>button update together</h1>
+<ButtonsUpdateTogether/>
   </>
 );
   
