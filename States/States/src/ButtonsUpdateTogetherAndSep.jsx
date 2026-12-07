@@ -16,7 +16,6 @@ function Mainbtn(){
     btn1set(btn1+1);
       btn2set(btn2+1);
 }
-
 return(
     <>
     <button onClick={Mainbtn}>Update both</button>
@@ -26,6 +25,4 @@ return(
   
     </>
 );
-
-
 }
