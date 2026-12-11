@@ -15,6 +15,25 @@ export default function Todo() {
             prevTodos.filter((prevTodos) => prevTodos.id != key
             ));
     };
+let updateTask =(key)=>{
+setTodo((prevTask)=>
+prevTask.map((todo)=>{
+    if(todo.id===key){
+    return{
+        ...todo,
+        work:todo.work.toUpperCase()
+    };
+    }
+
+    else{
+        return todo;
+    }
+})
+
+
+)
+}
+
     let updateTodo = (event) => {
         setTask(event.target.value);
     }
@@ -30,6 +49,7 @@ export default function Todo() {
                         <>
                             <li key={todos.id}>{todos.work}</li>
                             <button onClick={() => deleteTask(todos.id)}>Delete</button>
+                            <button onClick={()=>updateTask(todos.id)}>update</button>
                         </>
                     )}
                 </ul>
