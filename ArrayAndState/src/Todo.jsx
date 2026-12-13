@@ -29,8 +29,6 @@ prevTask.map((todo)=>{
         return todo;
     }
 })
-
-
 )
 }
 
