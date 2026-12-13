@@ -1,11 +1,12 @@
 import { useState } from 'react';
 import { v4 as uuidv4 } from 'uuid';
 export default function Todo() {
-    let [todo, setTodo] = useState([{ work: "sample task", id: uuidv4() }]);
+    let [todo, setTodo] = useState([{ work: "sample task", id: uuidv4(),isDone:false }]);
     let [task, setTask] = useState("");
+
     let addTask = () => {
         setTodo((prevTodo) => {
-            return [...prevTodo, { work: task, id: uuidv4() }]
+            return [...prevTodo, { work: task, id: uuidv4(),isDone:false }]
         });
         setTask("");
     };
@@ -21,7 +22,7 @@ prevTask.map((todo)=>{
     if(todo.id===key){
     return{
         ...todo,
-        work:todo.work.toUpperCase()
+        isDone:true
     };
     }
 
@@ -45,9 +46,16 @@ prevTask.map((todo)=>{
                 <ul>
                     {todo.map((todos) =>
                         <>
-                            <li key={todos.id}>{todos.work}</li>
+                       <li
+    key={todos.id}
+    style={{
+        textDecoration: todos.isDone ? "line-through" : "none"
+    }}
+>
+    {todos.work}
+</li>
                             <button onClick={() => deleteTask(todos.id)}>Delete</button>
-                            <button onClick={()=>updateTask(todos.id)}>update</button>
+                            <button onClick={()=>updateTask(todos.id)}>Mark as done</button>
                         </>
                     )}
                 </ul>
