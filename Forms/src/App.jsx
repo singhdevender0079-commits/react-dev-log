@@ -1,12 +1,14 @@
 import Comments from './Comments'
 import Form from './Form'
+import UseEffects from './UseEffects'
 import './App.css'
 
 function App() {
 
   return (
     <>
-    <Comments/>
+    <UseEffects/>
+    {/* <Comments/> */}
     {/* <Form/> */}
     </>
   )
